@@ -1186,7 +1186,7 @@ acf_add_local_field_group(array(
 					'show_column_sortable' => false,
 					'key' => 'field_6a3f374d6180b',
 					'label' => 'Author/Publisher Subtext',
-					'name' => 'lit_sub_txt',
+					'name' => 'lit_act',
 					'aria-label' => '',
 					'type' => 'text',
 					'instructions' => '[app_lit_act]',
@@ -2349,7 +2349,7 @@ For Published Google Doc of Exhibitor Packages Chart',
 	'description' => 'Applications & Info for vendors, panelists, etc',
 	'show_in_rest' => 1,
 	'display_title' => 'Participant/Partner Info - Options Page',
-	'allow_ai_access' => false,
+	'enable_acf_abilities' => 1,
 	'ai_description' => '',
 	'acfe' => array(
 		'autosync' => array(
@@ -2373,6 +2373,10 @@ For Published Google Doc of Exhibitor Packages Chart',
 				'key' => '',
 				'value' => '',
 			),
+			array(
+				'key' => '',
+				'value' => '',
+			),
 		),
 	),
 	'qef_simple_location_rules' => 0,
@@ -2380,7 +2384,7 @@ For Published Google Doc of Exhibitor Packages Chart',
 		'options-pages' => 'Options Pages',
 		'people' => 'People',
 	),
-	'modified' => 1794903964,
+	'modified' => 1796086976,
 ));
 
 endif;

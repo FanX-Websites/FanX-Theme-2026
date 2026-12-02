@@ -514,33 +514,6 @@
                     "rows": "",
                     "placeholder": "",
                     "new_lines": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69fa74658463f",
-                    "label": "Footer Smallprint Update",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "message",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "message": "to streamline all smallprint changes, you can now find the smallprint content on the Guests Option Page. For induvidual updates talk to the Dev about",
-                    "new_lines": "wpautop",
-                    "esc_html": 0,
-                    "acfe_settings": "",
-                    "acfe_permissions": ""
                 }
             ]
         },
@@ -696,7 +669,7 @@
             "show_column": false,
             "show_column_weight": 1000,
             "show_column_sortable": false,
-            "key": "field_6aecc887d1db0",
+            "key": "field_6b00f2bd6f2ed",
             "label": "(Column Endpoint)",
             "name": "",
             "aria-label": "",
@@ -710,8 +683,36 @@
                 "id": ""
             },
             "endpoint": 1,
+            "acfe_permissions": "",
             "allow_in_bindings": 0,
             "columns": "6\/12"
+        },
+        {
+            "allow_backendsearch": false,
+            "show_column_filter": false,
+            "allow_bulkedit": false,
+            "allow_quickedit": false,
+            "show_column": false,
+            "show_column_weight": 1000,
+            "show_column_sortable": false,
+            "key": "field_69fa74658463f",
+            "label": "Footer Smallprint Update",
+            "name": "",
+            "aria-label": "",
+            "type": "message",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "message": "to streamline all smallprint changes, you can now find the smallprint content on the Guests Option Page. For induvidual updates talk to the Dev about",
+            "new_lines": "wpautop",
+            "esc_html": 0,
+            "acfe_settings": "",
+            "acfe_permissions": ""
         },
         {
             "allow_backendsearch": false,
@@ -1721,11 +1722,15 @@
             {
                 "key": "",
                 "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
             }
         ]
     },
     "qef_simple_location_rules": 0,
-    "modified": 1793903447,
+    "modified": 1795224292,
     "acfe_categories": {
         "blog-posts": "Blog Posts"
     }

@@ -202,6 +202,7 @@ if ( file_exists( get_template_directory() . '/admin/theme-update-checker/plugin
         get_template_directory() . '/style.css', //Theme updates reliant on Stylesheet Versions
         'fanx-theme'
     );
+		$myUpdateChecker->setBranch('main');
 }
 
 

@@ -878,6 +878,9 @@ h3.table-chart-subtext {
   padding: 0; 
   margin: 0 auto; 
 }
+.table-chart ul li {
+  line-height: 1.5em;
+}
 
 .table-chart-small-print, .table-chart-small-print a{
   font-size: .9em;
