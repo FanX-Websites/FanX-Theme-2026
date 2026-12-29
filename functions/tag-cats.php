@@ -1,20 +1,15 @@
 <?php 
 /*
-Tweaks to Categories, Tags, Custom Taxonomies, etc
+Tags & Cats Functions 
 
-What this File Does: 
-    1 - Adds Category & Tag Support to All Post Types
-    2 - Allows Child Categories to Use Parent Category Templates
-    3 - Removes "Category: " Prefix from Category Archive Titles
-    4 - //TODO: Remove Parent Category Slug from Child Categories - Partners 
-        //NOTE: Look into Hierarchies in URLS for categories/tags
+
 */
 
 //URLS 
 
 
 //Add Support ----------------------------------->
-    // 1- support for Categories & Tags - Adds to all public post types except attachments and pages
+    // Support for Categories & Tags - Adds to all public post types except attachments and pages
     function df_add_taxonomies_to_all_post_types() {
         $post_types = get_post_types(['public' => true], 'names'); 
 
@@ -27,7 +22,7 @@ What this File Does:
     }
         add_action('init', 'df_add_taxonomies_to_all_post_types');
 
-    // 2- Support for Tags ON Taxonomies - Adds post_tag to multiple taxonomies
+    // Support for Tags ON Taxonomies - Adds post_tag to multiple taxonomies
     function df_register_taxonomy_for_objects() {
         $objects = apply_filters('df_tag_taxonomy_objects', array('category', 'fandoms', 'xp'));
         
@@ -41,7 +36,7 @@ What this File Does:
 
 //Parent & Child Category Page Tweaks ----------------------------------->
 
-    // 2- Templates - Child Copy Cats the Parents  ------------------->
+    //Templates - Child Copy Cats the Parents  ------------------->
         add_filter( 'category_template', function( $template ) {
             $cat = get_queried_object();
             
@@ -69,7 +64,7 @@ What this File Does:
 
 //Category & Taxonomy Types & Labels ----------------------------------------------->
     
-    // 3- Archive Page Settings - Remove Archive Prefix on Cat/Tax Page Titles
+    // Archive Page Settings - Remove Archive Prefix on Cat/Tax Page Titles
         add_filter( 'get_the_archive_title', function( $title ) { 
             if ( empty( $title ) ) {
                 return $title;
@@ -214,7 +209,23 @@ function fanx_render_alumni_post_block() {
     </div>
     <!-- END Post Block -------------------->
     <?php
-}
+} /* END Render */
+
+/* ADMIN COLUMNS*/
+    /* Add a Post ID column */ 
+   add_filter('manage_edit-category_columns', function ($columns) {
+        $position = 2; 
+
+    return array_slice($columns, 0, $position, true)
+        + ['term_id' => 'Post ID']
+        + array_slice($columns, $position, null, true);
+    });
+
+    add_filter('manage_category_custom_column', function ($content, $column, $term_id) {
+        return $column === 'term_id' ? $term_id : $content;
+    }, 10, 3);
+
+/* END ADMIN COLUMNS */
 
 
 

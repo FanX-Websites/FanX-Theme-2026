@@ -933,7 +933,7 @@ body::after {
   font-weight: 600;
   border: 0;
   border-radius: 0;
-  background-color: var(--color_brht);
+  background-color: var(--color_drk);
   display: flex;
     justify-content: center;
     align-items: center;
@@ -942,24 +942,25 @@ body::after {
     /*Space Between*/
 }
 .link-bar a{
-  color: var(--color_tru_wht);
+  color: var(--color_tru_blk);
   text-decoration: none;
   text-transform: uppercase;
 }
 .link-bar .block {
-  border: solid 5px var(--color_brht);
+  border: solid 5px var(--color_base);
+  background: var(--color_base);
 }
 .link-bar .inner-block{
-  border: 5px solid var(--color_drk);
   padding: 25px;
-  border-radius: 0; 
-  background-color: var(--color_acc_brht);
+  /* border-radius: 0;  */
+  background-color: var(--color_base_lght);
+  border: solid 5px var(--color_base_brht);
 }
 .tickets-block .inner-block{
-  border-radius: 0 45px 0 0; 
+  /* border-radius: 0 45px 0 0;  */
 }
 .ops-block .inner-block{
-  border-radius: 45px 0 0 0; 
+  /* border-radius: 45px 0 0 0;  */
 }
 @media (min-width: 801px) {
   .mobile-icons {
@@ -970,7 +971,7 @@ body::after {
 @media (max-width: 800px) {
   .mobile-icons a {
     padding:0 7px;
-    color: var(--color_tru_wht);
+    color: var(--color_tru_blk);
     font-size: clamp(2rem, 3em + 3vw, 3rem) !important; 
     gap: 0 1.5rem; 
   }
@@ -982,13 +983,15 @@ body::after {
     display: inline;
     font-size: 1.2em;
     font-weight: 500;
-    color: var(--color_tru_wht);
+    color: var(--color_tru_blk);
     margin: 0;
     padding: 0
   }
 
   .link-bar{
-    background-color: var(--color_acc_brht);
+    border: solid 7px var(--color_base);
+    border-radius: inherit ; 
+    background: var(--color_base_lght);
     padding: 0 20px; 
   }
 }
@@ -1008,17 +1011,33 @@ body::after {
 /** ---------------- POSTS & CONTENT GRIDS --------------------------- */
     
   /* Post Grid Container - Category Page - Post Grids */
-    .cat-tax.grid-container{
-        /* display: grid;
-        grid-template-columns: repeat(auto-fit,minmax(300px,1fr)); */
-        max-width: 1500px;
-        gap: 1px;
-        width: 90%;
-        padding: 0;
-        background-color: var(--color_acc);
-        /* border: 2px solid var(--color_lght); */
-      }
-
+        /* Post Grid Container - Category Page - Post Grids */
+        .cat-tax.grid-container {
+          display: flex;
+          /* was grid */
+          flex-wrap: wrap;
+          justify-content: center;
+          /* rows center, so 1 post sits in the middle */
+          align-items: stretch;
+          max-width: 1500px;
+          gap: 1px;
+          width: 90%;
+          padding: 0;
+        }
+    
+     .cat-tax.grid-container>.post-block {
+       flex: 1 1 min(300px, 100%);
+       max-width: calc(25% - 1px);
+       min-width: min(300px, 100%);
+       margin: 0;
+       padding: 7% 5%;
+       box-sizing: border-box;
+     }
+    
+        /* Filler blocks are not needed for centered rows */
+        .cat-tax.grid-container>.post-block:empty {
+          display: none;
+        }
     .post-block {
         width: 100%;
         min-width: 150px;
@@ -1027,7 +1046,7 @@ body::after {
         border-radius: 20px;
         background-color: var(--color_drk);
         outline: 1px solid var(--color_drk);
-        border: 2px solid var(--color_lght);
+        /* border: 2px solid var(--color_lght); */
         
       }/*update post-block*/
     .post.block {

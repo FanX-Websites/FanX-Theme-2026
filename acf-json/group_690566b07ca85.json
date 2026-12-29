@@ -3,13 +3,6 @@
     "title": "Participant Application Info",
     "fields": [
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_69f03b3186518",
             "label": "Exhibitors",
             "name": "",
@@ -28,13 +21,6 @@
             "selected": 0
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_690566b041964",
             "label": "Exhibitor Space Applications",
             "name": "app",
@@ -56,13 +42,6 @@
             "acfe_group_modal_size": "large",
             "sub_fields": [
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d2ee7de12e",
                     "label": "Next Event Waitlist\/Newsletter",
                     "name": "ex_news_url",
@@ -82,13 +61,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd9ca6421fc",
                     "label": "(Column 4\/12)",
                     "name": "",
@@ -107,38 +79,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39bd638e44",
-                    "label": "Exhibitor\/Vendor Booths",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "ie: Merchent Vendor",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 1,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908f682debb9",
                     "label": "Exhibitor\/Vendor Status",
                     "name": "ex_stat",
@@ -160,13 +100,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": 0,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6a3f298161805",
                     "label": "Exhibitor\/Vendor Call to Action",
                     "name": "ex_act",
@@ -185,16 +118,13 @@
                     "allow_in_bindings": 1,
                     "placeholder": "Apply SOON",
                     "prepend": "Status:",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908f6c0debba",
                     "label": "Exhibitor\/Vendor Link",
                     "name": "ex_url",
@@ -214,13 +144,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f39dbea2198",
                     "label": "Exhibitor\/Vendor Waitlist",
                     "name": "ex_wait",
@@ -240,231 +163,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39db1a2194",
-                    "label": "Cosplay Alley Booths",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "ie: Merchent Vendor",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39db4a2195",
-                    "label": "Cosplay Icon",
-                    "name": "cos_icon",
-                    "aria-label": "",
-                    "type": "font-awesome",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "icon_sets": [
-                        "solid",
-                        "regular",
-                        "brands"
-                    ],
-                    "custom_icon_set": "",
-                    "default_label": "&lt;i class=\"fa-classic fa-solid fa-book-open-reader fa-fw\"&gt;&lt;\/i&gt; Book Open Reader",
-                    "default_value": "{\"family\" : \"classic\", \"style\" : \"solid\", \"id\" : \"store\", \"label\" : \"Store\", \"unicode\" : \"f54e\"}",
-                    "save_format": "element",
-                    "allow_null": 0,
-                    "show_preview": 1,
-                    "enqueue_fa": 0,
-                    "allow_in_bindings": 0,
-                    "fa_live_preview": "",
-                    "choices": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39db7a2196",
-                    "label": "Cosplay Alley Status",
-                    "name": "cos_stat",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "app_cos_stat",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "Appy SOON",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "Apply SOON",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6a3f29c261807",
-                    "label": "Cosplay Alley Subtext",
-                    "name": "cos_sub_txt",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "[app_cos_sub_txt]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "Apply SOON",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f3a3af6c41e",
-                    "label": "Cosplay Alley Link",
-                    "name": "cos_url",
-                    "aria-label": "",
-                    "type": "link",
-                    "instructions": "app_cos_url",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "return_format": "url",
-                    "allow_in_bindings": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd89e5d9b9f",
-                    "label": "Cosplay Alley Waitlist",
-                    "name": "cos_wait",
-                    "aria-label": "",
-                    "type": "acfe_advanced_link",
-                    "instructions": "app_ex_wait",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39ca338e4a",
-                    "label": "Accordian END",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39dcfa2199",
-                    "label": "Accordian END (copy)",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69c572df54c45",
                     "label": "(Column 4\/12)",
                     "name": "",
@@ -483,38 +181,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8f697752d",
-                    "label": "Artist Alley BOOTH",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6971e5ba12c2c",
                     "label": "Artist Alley BOOTH Icon",
                     "name": "art_icon",
@@ -545,13 +211,6 @@
                     "choices": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908f75edebbd",
                     "label": "Artist Alley BOOTH Status",
                     "name": "art_stat",
@@ -573,13 +232,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": 0,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6a3f36a961808",
                     "label": "Artist Alley BOOTH Subtext",
                     "name": "art_act",
@@ -598,16 +250,13 @@
                     "allow_in_bindings": 1,
                     "placeholder": "Apply SOON",
                     "prepend": "Status:",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908f786debbe",
                     "label": "Artist Alley BOOTH Link",
                     "name": "art_url",
@@ -627,13 +276,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd89d5d9b9e",
                     "label": "Artist Alley BOOTH Waitlist",
                     "name": "art_wait",
@@ -653,208 +295,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8f887752e",
-                    "label": "Artist Alley TABLE",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8fbd77531",
-                    "label": "Artist Alley TABLE Icon",
-                    "name": "art_tbl_icon",
-                    "aria-label": "",
-                    "type": "font-awesome",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "icon_sets": [
-                        "solid",
-                        "regular",
-                        "brands"
-                    ],
-                    "custom_icon_set": "",
-                    "default_label": "&lt;i class=\"fa-classic fa-solid fa-book-open-reader fa-fw\"&gt;&lt;\/i&gt; Book Open Reader",
-                    "default_value": "{\"family\" : \"classic\", \"style\" : \"solid\", \"id\" : \"palette\", \"label\" : \"Palette\", \"unicode\" : \"f53f\"}",
-                    "save_format": "element",
-                    "allow_null": 0,
-                    "show_preview": 1,
-                    "enqueue_fa": 0,
-                    "allow_in_bindings": 0,
-                    "fa_live_preview": "",
-                    "choices": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8fdc77532",
-                    "label": "Artist Alley TABLE Status",
-                    "name": "art_tbl_stat",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "Coming SOON",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "Apply SOON",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6a3f36e661809",
-                    "label": "Artist Alley TABLE Subtext",
-                    "name": "art_tbl_sub_txt",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "[app_art_tbl_sub_txt]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "Apply SOON",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8fe477533",
-                    "label": "Artist Alley TABLE Link",
-                    "name": "art_tbl_url",
-                    "aria-label": "",
-                    "type": "acfe_advanced_link",
-                    "instructions": "app_art_url",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8fee77534",
-                    "label": "Artist Alley TABLE Waitlist",
-                    "name": "art_tbl_wait",
-                    "aria-label": "",
-                    "type": "acfe_advanced_link",
-                    "instructions": "app_art_url",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd8f967752f",
-                    "label": "Artist Alley END",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd875c0f13e",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -873,233 +313,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39bfa38e45",
-                    "label": "Artisan Crafters",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "incudes 3D Artists",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 1,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6971e59912c2b",
-                    "label": "Artisan Crafter Icon",
-                    "name": "ind_icon",
-                    "aria-label": "",
-                    "type": "font-awesome",
-                    "instructions": "",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "icon_sets": [
-                        "solid",
-                        "regular",
-                        "brands"
-                    ],
-                    "custom_icon_set": "",
-                    "default_label": "&lt;i class=\"fa-classic fa-solid fa-book-open-reader fa-fw\"&gt;&lt;\/i&gt; Book Open Reader",
-                    "default_value": "{\"family\" : \"classic\", \"style\" : \"solid\", \"id\" : \"store\", \"label\" : \"Store\", \"unicode\" : \"f54e\"}",
-                    "save_format": "element",
-                    "allow_null": 0,
-                    "show_preview": 1,
-                    "enqueue_fa": 0,
-                    "allow_in_bindings": 1,
-                    "fa_live_preview": "",
-                    "choices": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6908f6fadebbc",
-                    "label": "Artisan Crafter Status",
-                    "name": "ind_stat",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "[app_ind_stat]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "Apply SOON",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6a3f371c6180a",
-                    "label": "Artisan Crafter Subtext",
-                    "name": "ind_sub_txt",
-                    "aria-label": "",
-                    "type": "text",
-                    "instructions": "[app_ind_sub_txt]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "default_value": "",
-                    "maxlength": "",
-                    "allow_in_bindings": 1,
-                    "placeholder": "Apply SOON",
-                    "prepend": "Status:",
-                    "append": ""
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_6908fbd1b9536",
-                    "label": "Artisan Crafter Link",
-                    "name": "ind_url",
-                    "aria-label": "",
-                    "type": "acfe_advanced_link",
-                    "instructions": "[app_ind_url]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 0,
-                    "post_status": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69cd89c0d9b9d",
-                    "label": "Artisan Crafter Waitlist",
-                    "name": "ind_wait",
-                    "aria-label": "",
-                    "type": "acfe_advanced_link",
-                    "instructions": "[app_ind_wait]",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 0,
-                    "post_status": []
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39c7b38e48",
-                    "label": "Accordian END",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39c2638e46",
-                    "label": "Authors & Publishers",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 1,
-                    "multi_expand": 0,
-                    "endpoint": 0
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6971e5f112c2d",
                     "label": "Author\/Publisher Icon",
                     "name": "lit_icon",
@@ -1130,13 +343,6 @@
                     "choices": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd8935d9b99",
                     "label": "Author\/Publisher Status",
                     "name": "lit_stat",
@@ -1158,13 +364,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": 0,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6a3f374d6180b",
                     "label": "Author\/Publisher Subtext",
                     "name": "lit_act",
@@ -1183,16 +382,13 @@
                     "allow_in_bindings": 1,
                     "placeholder": "Apply SOON",
                     "prepend": "Status:",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd893ad9b9a",
                     "label": "Author\/Publisher Link",
                     "name": "lit_url",
@@ -1212,13 +408,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd89a8d9b9c",
                     "label": "Author\/Publisher Waitlist",
                     "name": "lit_wait",
@@ -1238,38 +427,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f39c9c38e49",
-                    "label": "Accordian END",
-                    "name": "",
-                    "aria-label": "",
-                    "type": "accordion",
-                    "instructions": "Comic Creator & 2D Artist",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "open": 0,
-                    "multi_expand": 0,
-                    "endpoint": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd887af9286",
                     "label": "(Column Endpoint)",
                     "name": "",
@@ -1290,19 +447,12 @@
             ]
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_69f03c62fe1d8",
             "label": "Exhibitor Information Packets",
             "name": "info",
             "aria-label": "",
             "type": "group",
-            "instructions": "Links created by Web Dev as needed. Use this section to manage all outgoing links\/docs across all websites.",
+            "instructions": "",
             "required": 0,
             "conditional_logic": 0,
             "wrapper": {
@@ -1313,18 +463,8 @@
             "layout": "block",
             "acfe_seamless_style": 0,
             "acfe_group_modal": 0,
-            "acfe_group_modal_close": 0,
-            "acfe_group_modal_button": "",
-            "acfe_group_modal_size": "large",
             "sub_fields": [
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f042179c385",
                     "label": "(Column 4\/12)",
                     "name": "",
@@ -1343,16 +483,9 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f041760b635",
                     "label": "Exhibitor Package Status",
-                    "name": "exhibitor_package_status_",
+                    "name": "ex_pkg_stat",
                     "aria-label": "",
                     "type": "text",
                     "instructions": "",
@@ -1363,21 +496,18 @@
                         "class": "",
                         "id": ""
                     },
-                    "default_value": "",
+                    "default_value": "Coming SOON",
                     "maxlength": "",
                     "allow_in_bindings": 0,
                     "placeholder": "",
                     "prepend": "",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f042209c386",
                     "label": "(Column 6\/12)",
                     "name": "",
@@ -1396,19 +526,12 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f03d510b634",
                     "label": "Exhibitor Package PDF\/ Published Google Doc Link",
                     "name": "ex_pkg_url",
                     "aria-label": "",
                     "type": "link",
-                    "instructions": "info_ex_pkg_url",
+                    "instructions": "[info_ex_pkg_url]",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -1417,40 +540,12 @@
                         "id": ""
                     },
                     "return_format": "url",
-                    "allow_in_bindings": 0
+                    "allow_in_bindings": 0,
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
-                    "key": "field_69f03cca0b633",
-                    "label": "Exhibitor Booth Breakdown (Chart) Link",
-                    "name": "booth_chrt_url",
-                    "aria-label": "",
-                    "type": "link",
-                    "instructions": "[info_booth_chrt_url] <\/br>\r\nFor Published Google Doc of Exhibitor Packages Chart",
-                    "required": 0,
-                    "conditional_logic": 0,
-                    "wrapper": {
-                        "width": "",
-                        "class": "",
-                        "id": ""
-                    },
-                    "return_format": "url",
-                    "allow_in_bindings": 1
-                },
-                {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69f042309c387",
                     "label": "(Column Endpoint)",
                     "name": "",
@@ -1468,16 +563,12 @@
                     "allow_in_bindings": 0,
                     "columns": "6\/12"
                 }
-            ]
+            ],
+            "acfe_group_modal_close": 0,
+            "acfe_group_modal_button": "",
+            "acfe_group_modal_size": "large"
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_69f03b3fc8147",
             "label": "Panelists",
             "name": "",
@@ -1496,13 +587,6 @@
             "selected": 0
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_6908fa1692c4f",
             "label": "Panelist\/Guest Applications",
             "name": "app",
@@ -1524,13 +608,6 @@
             "acfe_group_modal_size": "large",
             "sub_fields": [
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d2edfde12d",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -1549,13 +626,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69c5734654c46",
                     "label": "Programming Icon",
                     "name": "prog_icon",
@@ -1569,6 +639,13 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": false,
+                    "show_column_filter": false,
+                    "allow_bulkedit": false,
+                    "allow_quickedit": false,
+                    "show_column": false,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "icon_sets": [
                         "solid",
                         "regular",
@@ -1586,13 +663,6 @@
                     "choices": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_690567df41965",
                     "label": "Panel Programming",
                     "name": "pan_stat",
@@ -1614,13 +684,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6905688241966",
                     "label": "Panel Programming Link",
                     "name": "pan_url",
@@ -1634,12 +697,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -1647,6 +704,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 1,
+                    "post_status": []
+                },
+                {
                     "key": "field_69cd8a81e2051",
                     "label": "Panel Programming Waitlist",
                     "name": "pan_wait",
@@ -1666,13 +729,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d2f1373e5b",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -1691,13 +747,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fa3692c50",
                     "label": "Cosplay Judge\/Host",
                     "name": "cos_judge_stat",
@@ -1719,13 +768,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908faa392c51",
                     "label": "Cosplay Juge\/Host Link",
                     "name": "cos_judge_url",
@@ -1745,13 +787,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d2f1b73e5c",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -1770,19 +805,12 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fcb3ad734",
                     "label": "Cosplay Contestant",
                     "name": "cos_con_stat",
                     "aria-label": "",
                     "type": "text",
-                    "instructions": "",
+                    "instructions": "[cos_con_stat]",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -1795,16 +823,13 @@
                     "allow_in_bindings": 1,
                     "placeholder": "",
                     "prepend": "Status:",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fd0bad735",
                     "label": "Cosplay Contestant Link",
                     "name": "cos_con_url",
@@ -1824,13 +849,6 @@
                     "post_status": []
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_69cd8b4e0d084",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -1849,13 +867,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": 0,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fb45b9535",
                     "label": "Special Guest",
                     "name": "sp_stat",
@@ -1869,6 +880,13 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": 0,
+                    "show_column_filter": false,
+                    "allow_bulkedit": 0,
+                    "allow_quickedit": 0,
+                    "show_column": 0,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "default_value": "",
                     "maxlength": "",
                     "allow_in_bindings": 0,
@@ -1877,13 +895,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fc7e9196e",
                     "label": "Special Guest Link",
                     "name": "sp_url",
@@ -1897,12 +908,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -1910,6 +915,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 1,
+                    "post_status": []
+                },
+                {
                     "key": "field_697d2f1d73e5d",
                     "label": "(Column Endpoint)",
                     "name": "",
@@ -1923,6 +934,13 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": false,
+                    "show_column_filter": false,
+                    "allow_bulkedit": false,
+                    "allow_quickedit": false,
+                    "show_column": false,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "endpoint": 1,
                     "allow_in_bindings": 0,
                     "columns": "6\/12"
@@ -1930,13 +948,6 @@
             ]
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_69f03b43c8148",
             "label": "Media Partners & Sponsors",
             "name": "",
@@ -1955,13 +966,6 @@
             "selected": 0
         },
         {
-            "allow_backendsearch": false,
-            "show_column_filter": false,
-            "allow_bulkedit": false,
-            "allow_quickedit": false,
-            "show_column": false,
-            "show_column_weight": 1000,
-            "show_column_sortable": false,
             "key": "field_6908fc1f9196d",
             "label": "Media\/Partner Applications",
             "name": "app",
@@ -1978,18 +982,8 @@
             "layout": "block",
             "acfe_seamless_style": 0,
             "acfe_group_modal": 0,
-            "acfe_group_modal_close": 0,
-            "acfe_group_modal_button": "",
-            "acfe_group_modal_size": "large",
             "sub_fields": [
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d2f4673e5e",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -2008,13 +1002,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": 0,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fe83a23f5",
                     "label": "Press Pass",
                     "name": "press_stat",
@@ -2028,6 +1015,13 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": 0,
+                    "show_column_filter": false,
+                    "allow_bulkedit": 0,
+                    "allow_quickedit": 0,
+                    "show_column": 0,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "default_value": "Apply SOON",
                     "maxlength": "",
                     "allow_in_bindings": 1,
@@ -2036,13 +1030,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908febfa23f6",
                     "label": "Press Pass Link",
                     "name": "press_url",
@@ -2056,12 +1043,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 0,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -2069,6 +1050,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 0,
+                    "post_status": []
+                },
+                {
                     "key": "field_697d2f4e73e5f",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -2087,19 +1074,12 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": 1,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908feed75e00",
                     "label": "Convention Crew",
                     "name": "crew_stat",
                     "aria-label": "",
                     "type": "text",
-                    "instructions": "",
+                    "instructions": "[app_crew_stat]",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -2112,16 +1092,13 @@
                     "allow_in_bindings": 1,
                     "placeholder": "Apply Soon",
                     "prepend": "Status:",
-                    "append": ""
+                    "append": "",
+                    "show_column": 0,
+                    "allow_quickedit": 0,
+                    "allow_bulkedit": 0,
+                    "allow_backendsearch": 1
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d3397e63c8",
                     "label": "Convention Crew Link",
                     "name": "crew_url",
@@ -2135,12 +1112,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 0,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -2148,6 +1119,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 0,
+                    "post_status": []
+                },
+                {
                     "key": "field_69cd8bfdb827c",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -2166,13 +1143,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": 1,
-                    "show_column_filter": false,
-                    "allow_bulkedit": 0,
-                    "allow_quickedit": 0,
-                    "show_column": 0,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fdd0a23f3",
                     "label": "Sponsors",
                     "name": "spon_stat",
@@ -2186,6 +1156,13 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": 1,
+                    "show_column_filter": false,
+                    "allow_bulkedit": 0,
+                    "allow_quickedit": 0,
+                    "show_column": 0,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "default_value": "Get More Info",
                     "maxlength": "",
                     "allow_in_bindings": 1,
@@ -2194,13 +1171,6 @@
                     "append": ""
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_6908fe5da23f4",
                     "label": "Sponsors Link",
                     "name": "spon_url",
@@ -2214,12 +1184,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 1,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -2227,6 +1191,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 1,
+                    "post_status": []
+                },
+                {
                     "key": "field_69cd8c0db827d",
                     "label": "(Column 3\/12)",
                     "name": "",
@@ -2245,13 +1215,6 @@
                     "allow_in_bindings": 0
                 },
                 {
-                    "allow_backendsearch": false,
-                    "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
-                    "show_column_weight": 1000,
-                    "show_column_sortable": false,
                     "key": "field_697d35fe77650",
                     "label": "Sponsorship Deck PDF",
                     "name": "spon_deck",
@@ -2265,12 +1228,6 @@
                         "class": "",
                         "id": ""
                     },
-                    "post_type": "",
-                    "taxonomy": "",
-                    "allow_in_bindings": 0,
-                    "post_status": []
-                },
-                {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
                     "allow_bulkedit": false,
@@ -2278,6 +1235,12 @@
                     "show_column": false,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
+                    "post_type": "",
+                    "taxonomy": "",
+                    "allow_in_bindings": 0,
+                    "post_status": []
+                },
+                {
                     "key": "field_697d2f5173e60",
                     "label": "(Column Endpoint)",
                     "name": "",
@@ -2291,11 +1254,21 @@
                         "class": "",
                         "id": ""
                     },
+                    "allow_backendsearch": false,
+                    "show_column_filter": false,
+                    "allow_bulkedit": false,
+                    "allow_quickedit": false,
+                    "show_column": false,
+                    "show_column_weight": 1000,
+                    "show_column_sortable": false,
                     "endpoint": 1,
                     "allow_in_bindings": 0,
                     "columns": "6\/12"
                 }
-            ]
+            ],
+            "acfe_group_modal_close": 0,
+            "acfe_group_modal_button": "",
+            "acfe_group_modal_size": "large"
         }
     ],
     "location": [
@@ -2344,11 +1317,59 @@
             {
                 "key": "",
                 "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
             }
         ]
     },
     "qef_simple_location_rules": 0,
-    "modified": 1796086976,
+    "modified": 1798527505,
     "acfe_categories": {
         "options-pages": "Options Pages",
         "people": "People"
