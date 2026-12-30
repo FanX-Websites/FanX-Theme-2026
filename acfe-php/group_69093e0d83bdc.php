@@ -3,7 +3,6 @@
 if( function_exists('acf_add_local_field_group') ):
 
 acf_add_local_field_group(array(
-	'qef_simple_location_rules' => 0,
 	'key' => 'group_69093e0d83bdc',
 	'title' => 'Guest Profile Pages',
 	'fields' => array(
@@ -730,18 +729,17 @@ Automatically populates when a Blog Post Features this Profile in an Announcemen
 				array(
 					'allow_backendsearch' => false,
 					'show_column_filter' => false,
-					'allow_bulkedit' => false,
-					'allow_quickedit' => false,
-					'show_column' => false,
+					'allow_bulkedit' => 1,
+					'allow_quickedit' => 1,
+					'show_column' => 1,
 					'show_column_weight' => 1000,
 					'show_column_sortable' => false,
 					'key' => 'field_69fd0d48e7eb8',
-					'label' => 'Dedicated Product Category Link',
-					'name' => 'ded_prod_cat',
+					'label' => 'Guest Product Page in LEAP',
+					'name' => 'prod_url',
 					'aria-label' => '',
 					'type' => 'link',
-					'instructions' => '<p>[xp_ded_prod_cat] Use when a guest has their own product category in the shop</p>
-<i>*Currently replaces the Photo Op, Autograph links on their profile, and adds a link to the Celebrity Row eXtras status, when said products are on sale</i>',
+					'instructions' => '[xp_prod_cat] Creates link for the NEW guest product page.',
 					'required' => 0,
 					'conditional_logic' => 0,
 					'wrapper' => array(
@@ -2194,7 +2192,7 @@ The content here appears in the eXperience tab when there is no eXperiences chos
 	'description' => '',
 	'show_in_rest' => 0,
 	'display_title' => 'Guest Profile Pages',
-	'allow_ai_access' => false,
+	'enable_acf_abilities' => 1,
 	'ai_description' => '',
 	'acfe' => array(
 		'autosync' => array(
@@ -2202,13 +2200,28 @@ The content here appears in the eXperience tab when there is no eXperiences chos
 			1 => 'json',
 		),
 		'advanced' => '1',
+		'meta' => array(
+			array(
+				'key' => '',
+				'value' => '',
+			),
+			array(
+				'key' => '',
+				'value' => '',
+			),
+			array(
+				'key' => '',
+				'value' => '',
+			),
+		),
 	),
+	'qef_simple_location_rules' => 0,
 	'acfe_categories' => array(
 		'people' => 'People',
 		'posts' => 'Posts',
 		'profile-pages' => 'Profile Pages',
 	),
-	'modified' => 1788983352,
+	'modified' => 1798615234,
 ));
 
 endif;

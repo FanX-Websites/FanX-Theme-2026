@@ -174,7 +174,7 @@ get_header();
                         <span class="button button-coming-soon">Photo Ops Coming Soon</span>
                         <?php
                     else :
-                        $ded_link     = get_field( 'ded_prod_cat' ); // Post-level link field (overrides options)
+                        $ded_link     = get_field( 'prod_url' ); // Post-level link field (overrides options)
                         $auto_btn_url = ! empty( $ded_link['url'] )
                             ? $ded_link['url']
                             : get_field( 'celeb_grp_ops_url', 'option' );

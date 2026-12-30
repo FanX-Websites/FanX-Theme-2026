@@ -1,5 +1,4 @@
 {
-    "qef_simple_location_rules": 0,
     "key": "group_69093e0d83bdc",
     "title": "Guest Profile Pages",
     "fields": [
@@ -718,17 +717,17 @@
                 {
                     "allow_backendsearch": false,
                     "show_column_filter": false,
-                    "allow_bulkedit": false,
-                    "allow_quickedit": false,
-                    "show_column": false,
+                    "allow_bulkedit": 1,
+                    "allow_quickedit": 1,
+                    "show_column": 1,
                     "show_column_weight": 1000,
                     "show_column_sortable": false,
                     "key": "field_69fd0d48e7eb8",
-                    "label": "Dedicated Product Category Link",
-                    "name": "ded_prod_cat",
+                    "label": "Guest Product Page in LEAP",
+                    "name": "prod_url",
                     "aria-label": "",
                     "type": "link",
-                    "instructions": "<p>[xp_ded_prod_cat] Use when a guest has their own product category in the shop<\/p>\r\n<i>*Currently replaces the Photo Op, Autograph links on their profile, and adds a link to the Celebrity Row eXtras status, when said products are on sale<\/i>",
+                    "instructions": "[xp_prod_cat] Creates link for the NEW guest product page.",
                     "required": 0,
                     "conditional_logic": 0,
                     "wrapper": {
@@ -2172,16 +2171,31 @@
     "description": "",
     "show_in_rest": 0,
     "display_title": "Guest Profile Pages",
-    "allow_ai_access": false,
+    "enable_acf_abilities": 1,
     "ai_description": "",
     "acfe": {
         "autosync": [
             "php",
             "json"
         ],
-        "advanced": "1"
+        "advanced": "1",
+        "meta": [
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            },
+            {
+                "key": "",
+                "value": ""
+            }
+        ]
     },
-    "modified": 1788983352,
+    "qef_simple_location_rules": 0,
+    "modified": 1798615234,
     "acfe_categories": {
         "people": "People",
         "posts": "Posts",

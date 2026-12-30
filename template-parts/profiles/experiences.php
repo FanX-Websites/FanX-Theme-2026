@@ -18,7 +18,7 @@
         $xp_status_terms = get_the_terms( get_the_ID(), 'xp-status' ); //XP Status Triggers
         
         // Fetch shared product category link (used for photo ops, autographs, and celeb extras)
-        $ded_prod_cat_link = $xp['ded_prod_cat'] ?? '';
+        $ded_prod_cat_link = $xp['prod_url'] ?? '';
         $shared_link_url = '';
         if ( $ded_prod_cat_link ) {
             $shared_link_url = is_array($ded_prod_cat_link) ? ($ded_prod_cat_link['url'] ?? '') : $ded_prod_cat_link;
